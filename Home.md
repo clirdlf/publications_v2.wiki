@@ -31,7 +31,7 @@ Name the publication: "**Annual Report: yyyy-yyyy**".
    12. Click **Publish** (or **preview** if you would like to review first)  
 4. **Confirm** your presentation now appears in the community ([https://zenodo.org/communities/clir/](https://zenodo.org/communities/clir/))  
 
-## Updating the Site
+# Updating the Site
 
 You will need to be added to the Github repository to perform these tasks.
 
