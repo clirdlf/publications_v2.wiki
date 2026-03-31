@@ -27,7 +27,7 @@ Name the publication: "**Annual Report: yyyy-yyyy**".
    8. **Keywords**: Annual Reports | Preservation | Archives ...
    8. **Description**: Description of the publication. Can use same abstract as provided on CLIR website, if applicable.
    9. **Creative Commons Attribution 4.0 International:** Keep this selected unless special licensing arrangement made with authors.
-   11. **Publisher**: CLIR
+   11. **Publisher**: Council on Libraries and Information Resources
    12. Click **Publish** (or **preview** if you would like to review first)  
 4. **Confirm** your presentation now appears in the community ([https://zenodo.org/communities/clir/](https://zenodo.org/communities/clir/))  
 
