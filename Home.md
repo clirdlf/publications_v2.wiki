@@ -31,3 +31,13 @@ Name the publication: "**Annual Report: yyyy-yyyy**".
    12. Click **Publish** (or **preview** if you would like to review first)  
 4. **Confirm** your presentation now appears in the community ([https://zenodo.org/communities/clir/](https://zenodo.org/communities/clir/))  
 
+## Updating the Site
+
+You will need to be added to the Github repository to perform these tasks.
+
+Once you have added a new publication, navigate to [Actions](https://github.com/clirdlf/publications_v2/actions).
+
+* Click on [Build & Deploy](https://github.com/clirdlf/publications_v2/actions/workflows/build-deploy.yml) (on the left-hand side)
+* Click on the **Run workflow** button (on the right)
+* Wait...this currently takes about 15 minutes as it fetches cover images from Zenodo 
+* If everything goes correctly, you should eventually see green checkmarks for the build
